@@ -1,0 +1,443 @@
+Date: Tue, 7 Oct 2025 05:30:54 +0000 (UTC)
+Message-ID: <233102903.1.1759815054257@992fa9cd0998>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_0_946270429.1759815054231"
+
+------=_Part_0_946270429.1759815054231
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>RA Work Process</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>RA Work Process</h1>
+    <div class=3D"Section1">
+        <p>This document explains the process that we are following for the=
+ development of Reporting and Automation related tasks. Generally, the task=
+s are divided broadly into the following categories:</p>
+<ul>
+<li>
+<p>New Report</p></li>
+<li>
+<p>Derived Report (using existing report or small modification in existing =
+report)</p></li>
+<li>
+<p>Export report to Compliance Home (and Automate report)</p></li>
+<li>
+<p>Bugs in the existing report</p></li>
+</ul>
+<h3 id=3D"RAWorkProcess-NewReport">New Report</h3>
+<p>When there is a new requirement of the report and we can=E2=80=99t achie=
+ve the requirement using the existing report then only we have to create a =
+new report.</p>
+<p>Make sure the ticket contains all the required information:</p>
+<ul>
+<li>
+<p>New report title</p></li>
+<li>
+<p>New report description</p></li>
+<li>
+<p>Required parameter list with default value and data type</p></li>
+<li>
+<p>Hidden parameter details (if any)</p></li>
+</ul>
+<p>Sometimes there could be a possibility that you need to add/update some =
+functionality in <code>query_summary</code> API to achieve the requirement =
+(e.g. add a new data-type in <code>query_summary</code>)</p>
+<p>The following are some points that should be considered when developing =
+the new report:</p>
+<ul>
+<li>
+<p>Add a <a href=3D"https://eventussystems.atlassian.net/wiki/spaces/SERVIC=
+ES/pages/2365325339/RA+Work+Process#Checklist" rel=3D"nofollow">checklist</=
+a> to the ticket</p></li>
+<li>
+<p>Confirm the time estimation given for the ticket</p></li>
+<li>
+<p>First, create a new report on the development/sandbox instance</p></li>
+<li>
+<p>If the development server doesn=E2=80=99t have the data to verify the re=
+port then load the sample segment from the production host on a development=
+ server. please refer to these steps to create a scenario on the sandbox in=
+stance: <a href=3D"https://eventussystems.atlassian.net/wiki/spaces/SERVICE=
+S/pages/2218721281/Standard+ETL+Change+Walkthrough#%5CuD83D%5CuDCD8-Reprodu=
+ce-the-issue-on-development-host" rel=3D"nofollow">here</a></p></li>
+<li>
+<p>Share the output result/screen-shot and link of your Sanbox report in th=
+e ticket for review (CX Team/Reporter)</p></li>
+<li>
+<p>Once reviewed, commit the changes and create PR for review from the deve=
+lopment team</p></li>
+<li>
+<p>After getting approval on the PR, deploy the report on the production ho=
+st and run the sample report</p></li>
+<li>
+<p>Add production running report link and screen-shot in the ticket</p></li=
+>
+<li>
+<p>Make sure the report doesn=E2=80=99t have any impact on existing reports=
+ or automation</p></li>
+<li>
+<p>Log the time spent on the ticket before moving it to review or closing t=
+he ticket</p></li>
+</ul>
+<h4 id=3D"RAWorkProcess-Checklist">Checklist</h4>
+<ul class=3D"inline-task-list" data-inline-tasks-content-id=3D"2365325339">
+<li data-inline-task-id=3D"776"><span class=3D"placeholder-inline-tasks">Cr=
+eate a new report based on the requirement</span></li>
+<li data-inline-task-id=3D"777"><span class=3D"placeholder-inline-tasks">Te=
+st that report on the development/sandbox instance</span></li>
+<li data-inline-task-id=3D"778"><span class=3D"placeholder-inline-tasks">Ve=
+rify the report result from the reporter</span></li>
+<li data-inline-task-id=3D"779"><span class=3D"placeholder-inline-tasks">Co=
+mmit the code changes and create PR</span></li>
+<li data-inline-task-id=3D"780"><span class=3D"placeholder-inline-tasks">De=
+ploy the changes on the production host</span></li>
+<li data-inline-task-id=3D"781"><span class=3D"placeholder-inline-tasks">Ru=
+n the report on the production host</span></li>
+<li data-inline-task-id=3D"782"><span class=3D"placeholder-inline-tasks">Sh=
+are screenshots and report running references in the ticket</span></li>
+</ul>
+<h4 id=3D"RAWorkProcess-StepstoDeployReportonProductionHost">Steps to Deplo=
+y Report on Production Host</h4>
+<ol start=3D"1">
+<li>
+<p>Upload the new report to the production host from your local machine usi=
+ng the terminal:</p></li>
+</ol>
+<p style=3D"margin-left: 60.0px;"><code>scp &lt;Path of the new report file=
+ from local&gt; validus@&lt;xyz&gt;-cloud:/home/validus/notebooks/public/sa=
+mples/</code></p>
+<p style=3D"margin-left: 60.0px;">Example:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">scp ~/D=
+esktop/new_report.ipynb validus@pune-dev:/home/validus/notebooks/public/sam=
+ples/</pre>
+</div>
+</div>
+<ol start=3D"2">
+<li>
+<p>Make an entry of the new report in the <code>notebooks.json</code> file =
+located below locations:</p></li>
+</ol>
+<p style=3D"margin-left: 30.0px;"><code>~/db/components/compapp/records/not=
+ebooks.json</code></p>
+<p style=3D"margin-left: 30.0px;"><code>~/config/db/notebooks.json</code></=
+p>
+<p style=3D"margin-left: 30.0px;"><code>./etc/validus/db/notebooks.json</co=
+de></p>
+<ol start=3D"3">
+<li>
+<p>Run the following command to build the changes:</p></li>
+</ol>
+<p style=3D"margin-left: 30.0px;"><code>validus config build;validus db loa=
+d ~/db/components/compapp/records/notebooks.json</code></p>
+<p style=3D"margin-left: 30.0px;"><code>validus config build;validus db loa=
+d ~/config/db/notebooks.json</code></p>
+<p style=3D"margin-left: 30.0px;"><code>validus config build;validus db loa=
+d ./etc/validus/db/notebooks.json</code></p>
+<ol start=3D"4">
+<li>
+<p>Verify that the new report is visible on the notebook viewer</p></li>
+</ol>
+<p><strong>NOTE</strong>: Make sure the segment is not running while deploy=
+ing the new report on the production host.</p>
+<p></p>
+<h3 id=3D"RAWorkProcess-DerivedReport">Derived Report</h3>
+<p>There could be a possibility that the client wants a report similar to t=
+he existing report with some minor changes. Mostly derived report has chang=
+es in the parameter values. In most cases, the derived report is derived us=
+ing the existing report or the <code>query_summary</code> template report.<=
+/p>
+<p>The following are some points that need to be considered while working o=
+n derived report tickets:</p>
+<ul>
+<li>
+<p>Make sure the ticket has a proper description of the requirement like</p=
+>
+<ul>
+<li>
+<p>Derived report title</p></li>
+<li>
+<p>Derived report description</p></li>
+<li>
+<p>Derived report parameters default and hidden values</p></li>
+</ul></li>
+<li>
+<p>Add a checklist to the ticket</p></li>
+<li>
+<p>Confirm the time estimation given for the ticket</p></li>
+<li>
+<p>Make a derived report entry in the <code>notebooks.json</code> file on t=
+he development/sandbox host at the following location:<br><code>/db/compapp=
+/records/notebooks.json</code></p></li>
+<li>
+<p>Execute <code>vdev build</code> on the development/sandbox instance</p><=
+/li>
+<li>
+<p>Verify the report is running and giving the same result as expected</p><=
+/li>
+<li>
+<p>Share the output result/screen-shot and link of your Sanbox report in th=
+e ticket for review (CX Team/Reporter)</p></li>
+<li>
+<p>Once reviewed, commit the changes and create PR for review from the deve=
+lopment team</p></li>
+<li>
+<p>After getting approval on the PR, deploy the report on the production ho=
+st and run the sample report</p></li>
+<li>
+<p>Add production running report link and screen-shot in the ticket</p></li=
+>
+<li>
+<p>Make sure the report doesn=E2=80=99t have any impact on existing reports=
+ or automation</p></li>
+<li>
+<p>Log the time spent on the ticket before moving it to review or closing t=
+he ticket</p></li>
+</ul>
+<p></p>
+<h4 id=3D"RAWorkProcess-Checklist.1">Checklist</h4>
+<ul class=3D"inline-task-list" data-inline-tasks-content-id=3D"2365325339">
+<li data-inline-task-id=3D"783"><span class=3D"placeholder-inline-tasks">Ad=
+d a new entry of the derived report in the <code>notebooks.json</code> file=
+</span></li>
+<li data-inline-task-id=3D"784"><span class=3D"placeholder-inline-tasks">Te=
+st and verify the report is giving the expected result on the development/s=
+andbox instance</span></li>
+<li data-inline-task-id=3D"785"><span class=3D"placeholder-inline-tasks">Ve=
+rify the report result from the reporter</span></li>
+<li data-inline-task-id=3D"786"><span class=3D"placeholder-inline-tasks">Co=
+mmit the code changes and create PR</span></li>
+<li data-inline-task-id=3D"787"><span class=3D"placeholder-inline-tasks">De=
+ploy the changes on the production host</span></li>
+<li data-inline-task-id=3D"788"><span class=3D"placeholder-inline-tasks">Ru=
+n the report on the production host</span></li>
+<li data-inline-task-id=3D"789"><span class=3D"placeholder-inline-tasks">Sh=
+are screenshots and report running references in the ticket</span></li>
+</ul>
+<p></p>
+    </div>
+</body>
+</html>
+------=_Part_0_946270429.1759815054231--

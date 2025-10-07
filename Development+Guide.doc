@@ -1,0 +1,473 @@
+Date: Tue, 7 Oct 2025 05:31:15 +0000 (UTC)
+Message-ID: <1291691569.3.1759815075766@992fa9cd0998>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_2_1694786619.1759815075766"
+
+------=_Part_2_1694786619.1759815075766
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>Development Guide</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>Development Guide</h1>
+    <div class=3D"Section1">
+        <style type=3D"text/css">/*<![CDATA[*/
+div.rbtoc1759815075685 {padding: 0px;}
+div.rbtoc1759815075685 ul {list-style: disc;margin-left: 0px;}
+div.rbtoc1759815075685 li {margin-left: 0px;padding-left: 0px;}
+
+/*]]>*/</style>
+<div class=3D"toc-macro rbtoc1759815075685">
+<ul class=3D"toc-indentation">
+<li><a href=3D"#DevelopmentGuide-Overview">Overview</a></li>
+<li><a href=3D"#DevelopmentGuide-UsefulCommands">Useful Commands</a>
+<ul class=3D"toc-indentation">
+<li><a href=3D"#DevelopmentGuide-SegmentPhaseTiming">Segment Phase Timing</=
+a></li>
+<li><a href=3D"#DevelopmentGuide-SegmentStartandStopTime">Segment Start and=
+ Stop Time</a></li>
+<li><a href=3D"#DevelopmentGuide-SegmentHealth">Segment Health</a></li>
+<li><a href=3D"#DevelopmentGuide-CheckMD5SUM">Check MD5 SUM</a></li>
+<li><a href=3D"#DevelopmentGuide-Uploadreport/notebook(New/Existing)tothePr=
+oduction">Upload report/notebook (New/Existing) to the Production</a></li>
+<li><a href=3D"#DevelopmentGuide-Addnew/derivedreportentryinnotebooks.json"=
+>Add new/derived report entry in notebooks.json</a></li>
+</ul></li>
+<li><a href=3D"#DevelopmentGuide-Pointstoremember">Points to remember</a></=
+li>
+<li><a href=3D"#DevelopmentGuide-CodingStandards">Coding Standards</a></li>
+</ul>
+</div>
+<h3 id=3D"DevelopmentGuide-Overview">Overview</h3>
+<p>This guide aims to provide developers with a set of best practices for d=
+evelopment, common useful commands, tips &amp; tricks, etc.</p>
+<h3 id=3D"DevelopmentGuide-UsefulCommands">Useful Commands</h3>
+<div class=3D"confluence-information-macro confluence-information-macro-inf=
+ormation">
+<span class=3D"aui-icon aui-icon-small aui-iconfont-info confluence-informa=
+tion-macro-icon"></span>
+<div class=3D"confluence-information-macro-body">
+<h4 id=3D"DevelopmentGuide-SegmentPhaseTiming">Segment Phase Timing</h4>
+</div>
+</div>
+<p>Following are the commands to get the timing for the different segment p=
+hases on the production host. This will be helpful to know when to set Auto=
+mation and the time when the segment is complete (Segment Shutdown)</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">$ date
+$ vsql "select event_tm,msg2 from event where event_type_id =3D 32 order by=
+ event_tm" --epoch -t &lt;DATE&gt;</pre>
+</div>
+</div>
+<p>The first command (<code>$ date</code>) will return the current date tim=
+e of the host, you have to pass the date from this command output to the se=
+cond command (in place of <code>&lt;DATE&gt;</code>).</p>
+<p></p>
+<div class=3D"confluence-information-macro confluence-information-macro-inf=
+ormation">
+<span class=3D"aui-icon aui-icon-small aui-iconfont-info confluence-informa=
+tion-macro-icon"></span>
+<div class=3D"confluence-information-macro-body">
+<h4 id=3D"DevelopmentGuide-SegmentStartandStopTime">Segment Start and Stop =
+Time</h4>
+</div>
+</div>
+<p>Following are the commands to get the timing when the segment starts and=
+ stops. From that we can calculate the time required to run the segment:</p=
+>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">$ vsql =
+"select min(event_tm) start_time, max(event_tm) stop_time from event" --epo=
+ch -t &lt;SEGMENT&gt;</pre>
+</div>
+</div>
+<p></p>
+<div class=3D"confluence-information-macro confluence-information-macro-inf=
+ormation">
+<span class=3D"aui-icon aui-icon-small aui-iconfont-info confluence-informa=
+tion-macro-icon"></span>
+<div class=3D"confluence-information-macro-body">
+<h4 id=3D"DevelopmentGuide-SegmentHealth">Segment Health</h4>
+</div>
+</div>
+<p>A detailed description of the segment like when started, which procedure=
+s run, any issue while running the segment, etc.</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">$ segme=
+nt_health  VALIDUS_20230710</pre>
+</div>
+</div>
+<p></p>
+<div class=3D"confluence-information-macro confluence-information-macro-inf=
+ormation">
+<span class=3D"aui-icon aui-icon-small aui-iconfont-info confluence-informa=
+tion-macro-icon"></span>
+<div class=3D"confluence-information-macro-body">
+<h4 id=3D"DevelopmentGuide-CheckMD5SUM">Check MD5 SUM</h4>
+</div>
+</div>
+<p>To check if the files on the production host are the same as on the sour=
+ce control, you have to download both files to the same folder (local is be=
+st) and find the MD5SUM of both files. If MD5SUM is identical then both fil=
+es are the same and if different then you need to update production with th=
+e latest one.</p>
+<p><em>NOTE: Before updating any files on the production host, make sure to=
+ take a backup of that files.</em></p>
+<p>Command to check MD5SUM:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">$ echo =
+-n "&lt;FILE_PATH&gt;" | md5sum</pre>
+</div>
+</div>
+<p></p>
+<div class=3D"confluence-information-macro confluence-information-macro-inf=
+ormation">
+<span class=3D"aui-icon aui-icon-small aui-iconfont-info confluence-informa=
+tion-macro-icon"></span>
+<div class=3D"confluence-information-macro-body">
+<h4 id=3D"DevelopmentGuide-Uploadreport/notebook(New/Existing)totheProducti=
+on">Upload report/notebook (New/Existing) to the Production</h4>
+</div>
+</div>
+<p>There are multiple ways to upload files on the production host:</p>
+<ol start=3D"1">
+<li>
+<p><strong>Using JupyterLab:</strong></p>
+<ol start=3D"1">
+<li>
+<p>First, you have to create a folder on the JupyterLab home with your name=
+</p></li>
+<li>
+<p>Upload/Paste the notebook that you want to upload</p></li>
+<li>
+<p>Copy that file to the Validus notebook folder using the following comman=
+d:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">$ cp /h=
+ome/validus/data/jupyterhub/notebooks/validus/&lt;USER_FOLDER&gt;/&lt;NOTEB=
+OOK&gt;.ipynb \
+    /home/validus/notebooks/public/samples/&lt;NOTEBOOK&gt;.ipynb</pre>
+</div>
+</div></li>
+</ol></li>
+<li>
+<p><strong>Using </strong><code>SSH</code><strong>:</strong><br>
+You can upload the files directly from your local to the production host us=
+ing the following <code>scp</code> command:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">$ scp &=
+lt;NOTEBOOK&gt;.ipynb validus@&lt;CLINET-HOST&gt;:/home/validus/notebooks/p=
+ublic/samples/</pre>
+</div>
+</div>
+<p>It will prompt for the phrase (press enter) and the ssh password of the =
+host.</p></li>
+</ol>
+<div class=3D"confluence-information-macro confluence-information-macro-not=
+e">
+<span class=3D"aui-icon aui-icon-small aui-iconfont-warning confluence-info=
+rmation-macro-icon"></span>
+<div class=3D"confluence-information-macro-body">
+<p>NOTE: To run the above command, you need SSH access to the production ho=
+st.</p>
+</div>
+</div>
+<p>If you are uploading a new report/notebook, you need to add its entry in=
+ the <code>notebooks.json</code> file (Refer <a href=3D"https://eventussyst=
+ems.atlassian.net/wiki/spaces/SERVICES/pages/2201452545/Development+Guide#A=
+dd-new%2Fderived-report-entry-in-notebooks.json" rel=3D"nofollow">here</a>)=
+.</p>
+<p></p>
+<div class=3D"confluence-information-macro confluence-information-macro-inf=
+ormation">
+<span class=3D"aui-icon aui-icon-small aui-iconfont-info confluence-informa=
+tion-macro-icon"></span>
+<div class=3D"confluence-information-macro-body">
+<h4 id=3D"DevelopmentGuide-Addnew/derivedreportentryinnotebooks.json">Add n=
+ew/derived report entry in notebooks.json</h4>
+</div>
+</div>
+<p>After creating a new notebook/report or deriving a report using some exi=
+sting report, you need to add its entry in the <code>notebooks.json</code> =
+file. This file exists on the production host at the following different pl=
+aces:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">~/db/co=
+mponents/compapp/records/notebooks.json
+~/config/db/notebooks.json
+/etc/validus/db/notebooks.json</pre>
+</div>
+</div>
+<p>You have to add an entry in the above files and execute the below build =
+command:</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Confluence" data-theme=3D"Confluence">$ valid=
+us config build;validus db load ~/db/components/compapp/records/notebooks.j=
+son
+$ validus config build;validus db load ~/config/db/notebooks.json
+$ validus config build;validus db load /etc/validus/db/notebooks.json</pre>
+</div>
+</div>
+<p>We don=E2=80=99t need to wait for segment to stop to make the above chan=
+ges</p>
+<h3 id=3D"DevelopmentGuide-Pointstoremember">Points to remember <br></h3>
+<ul>
+<li>
+<p>If there is a change in <code>etl_trancript.pck</code>, Do the changes a=
+nd run <code>validus db build</code> when no segment is running.</p></li>
+</ul>
+<p></p>
+<div class=3D"confluence-information-macro confluence-information-macro-inf=
+ormation">
+<span class=3D"aui-icon aui-icon-small aui-iconfont-info confluence-informa=
+tion-macro-icon"></span>
+<div class=3D"confluence-information-macro-body">
+<p>Command to change 5 days to 7 days segment running</p>
+</div>
+</div>
+<p>change in the <code>~/bin/*_file_lib.sh</code></p>
+<p>change: <code>RUN_SCHEDULE_DAYS=3D5</code> to <code>RUN_SCHEDULE_DAYS=3D=
+7</code><br></p>
+<h3 id=3D"DevelopmentGuide-CodingStandards">Coding Standards</h3>
+<p></p>
+<p></p>
+<p></p>
+    </div>
+</body>
+</html>
+------=_Part_2_1694786619.1759815075766--
